@@ -1,0 +1,16 @@
+
+{
+  "latestVersion": "1.0.0.6",
+  "minimumVersion": "1.0.0.0",
+  "releaseDate": "2026-12-13",
+  "releaseNotes": [
+    "Initial StorageScope public release.",
+    "Improved application startup reliability.",
+    "Added update checking."
+  ],
+  "updateAvailable": false,
+  "packageUrl": "",
+  "packageFileName": "",
+  "sha256": "",
+  "architecture": "x64"
+}
