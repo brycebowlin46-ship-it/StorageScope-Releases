@@ -1,16 +1,15 @@
-
 {
-  "latestVersion": "1.0.0.6",
+  "latestVersion": "1.0.0.11",
   "minimumVersion": "1.0.0.0",
-  "releaseDate": "2026-12-13",
+  "releaseDate": "2026-12-14",
   "releaseNotes": [
-    "Initial StorageScope public release.",
-    "Improved application startup reliability.",
-    "Added update checking."
+    "StorageScope release published through StorageScope Owner.",
+    "Includes verified MSIX package integrity information.",
+    "Update manifest automatically synchronized with GitHub."
   ],
-  "updateAvailable": false,
-  "packageUrl": "",
-  "packageFileName": "",
-  "sha256": "",
+  "updateAvailable": true,
+  "packageUrl": "https://github.com/brycebowlin46-ship-it/StorageScope-Releases/releases/download/untagged-29fa0df5f4bcfe1ea819/StorageScope_1.0.0.11_x64.msix",
+  "packageFileName": "StorageScope_1.0.0.11_x64.msix",
+  "sha256": "aff102896bd7322d87494706045de52b41a62b8a3682c4ed41802710f24a300b",
   "architecture": "x64"
 }
